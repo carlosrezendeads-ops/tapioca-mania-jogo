@@ -1,0 +1,1 @@
+{"name": "Tapioca Mania", "short_name": "Tapioca Mania", "start_url": "./", "scope": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#46aefd", "theme_color": "#3a2a20", "icons": [{"src": "icone-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}]}
